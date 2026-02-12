@@ -1,0 +1,111 @@
+# music.info.card
+This HTML code creates a YouTube Music–style channel page layout with a banner image at the top. It shows a music logo, channel name, subscriber count, and a Subscribe button that opens YouTube Music in a new tab. At the bottom, a fixed navigation menu displays Home, Shorts, and Subscriptions option
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>YouTube Music</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+/* Banner */
+.banner{
+    height:250px;
+    background:url("https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f")
+    center/cover no-repeat;
+}
+
+/* Channel area */
+.channel{
+    display:flex;
+    align-items:center;
+    padding:20px;
+}
+
+/* Logo */
+.logo{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:#e91e63;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:40px;
+    color:white;
+    margin-right:20px;
+}
+
+.details h2{
+    margin:0;
+}
+.details p{
+    margin:5px 0;
+    color:gray;
+}
+
+/* Subscribe button */
+.subscribe{
+    margin-left:auto;
+}
+.subscribe button{
+    background:black;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+/* Bottom menu */
+.menu{
+    position:fixed;
+    bottom:0;
+    width:100%;
+    display:flex;
+    justify-content:space-around;
+    border-top:1px solid #ddd;
+    padding:10px 0;
+    background:white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="banner"></div>
+
+<div class="channel">
+    <div class="logo">🎵</div>
+
+    <div class="details">
+        <h2>Music ✔</h2>
+        <p>126M subscribers</p>
+        <p>Official YouTube Music Channel</p>
+    </div>
+
+    <div class="subscribe">
+        <button onclick="openPage()">Subscribe</button>
+    </div>
+</div>
+
+<div class="menu">
+    <div>🏠 Home</div>
+    <div>▶ Shorts</div>
+    <div>📺 Subscriptions</div>
+</div>
+
+<script>
+function openPage(){
+    window.open("https://music.youtube.com", "_blank");
+}
+</script>
+
+</body>
+</html>
